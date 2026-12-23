@@ -486,6 +486,15 @@ GitHub: [AI_CyberShield Repository](https://github.com/endymion-div/AI_CyberShie
 
 ---
 
+## 👥 Contributors
+
+Developed as part of the Bifrost Global AI Hackathon.
+
+Team members and their respective GitHub profiles are here:
+
+- **[Oishee Biswas](https://github.com/selenophile-67)** — Project Development
+- **[Sneha Ghosh](https://github.com/endymion-div)** — Project Development
+
 ## ⭐ Support
 
 If you find **AI CyberShield** useful or interesting, consider giving the repository a ⭐ on GitHub.
