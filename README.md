@@ -480,7 +480,7 @@ If you intend to make the project open source, consider adding an appropriate li
 
 ## 👥 Contributors
 
-Developed as part of the Bifrost Global AI Hackathon.
+Developed as part of the VibeXCodes 2026.
 
 Team members and their respective GitHub profiles are here:
 
