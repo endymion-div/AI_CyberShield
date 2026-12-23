@@ -478,22 +478,15 @@ If you intend to make the project open source, consider adding an appropriate li
 
 ---
 
-## 👨‍💻 Author
-
-**endymion-div**
-
-GitHub: [AI_CyberShield Repository](https://github.com/endymion-div/AI_CyberShield?utm_source=chatgpt.com)
-
----
-
 ## 👥 Contributors
 
 Developed as part of the Bifrost Global AI Hackathon.
 
 Team members and their respective GitHub profiles are here:
 
-- **[Oishee Biswas](https://github.com/selenophile-67)** — Project Development
-- **[Sneha Ghosh](https://github.com/endymion-div)** — Project Development
+- **[Oishee Biswas](https://github.com/selenophile-67)** — Frontend Developer
+
+- **[Sneha Ghosh](https://github.com/endymion-div)** — Backend Developer
 
 ## ⭐ Support
 
